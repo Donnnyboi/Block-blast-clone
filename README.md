@@ -19,3 +19,23 @@ npm install
 npm start
 ```
 blockerino uses Expo - you can use Expo Go, emulators, or the web to run.
+
+## Flutter version
+
+A parallel Flutter implementation is available in [`flutter_app`](./flutter_app).
+The Expo app remains the default root application during the migration.
+
+After installing Flutter, run:
+
+```bash
+cd flutter_app
+flutter pub get
+flutter run
+```
+
+Run the Flutter board-logic tests with:
+
+```bash
+cd flutter_app
+flutter test
+```
